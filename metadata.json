@@ -1,0 +1,8 @@
+{
+  "name": "Remix: استمارة الطلب السرية للجوال",
+  "description": "استمارة طلبات آمنة مخصصة للجوال تحتوي على اختيار متعدد للمنتجات والكميات المحدودة وتحديد الموقع عبر خرائط جوجل مابز مع إشعار تلقائي للايميل مع واجهة باللغة العربية Cairo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
